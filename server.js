@@ -13,10 +13,6 @@ app.get('/', (req, res) => {
   res.sendFile(path.join(__dirname, 'doyi.html'));
 });
 
-app.get('/money55', (req, res) => {
-  res.type('html').sendFile(path.join(__dirname, 'money55'));
-});
-
 app.use(express.static(__dirname));
 
 app.listen(PORT, HOST, () => {
